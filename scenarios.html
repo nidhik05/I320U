@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scenarios — VANTAGE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">VANTAGE<span>.</span></a>
+    <ul>
+      <li><a href="index.html#team">Team</a></li>
+      <li><a href="index.html#customer">Customer</a></li>
+      <li><a href="index.html#problem">Problem</a></li>
+      <li><a href="index.html#solution">Solution</a></li>
+      <li><a href="index.html#scope">Scope</a></li>
+      <li><a href="index.html#stakeholders">Stakeholders</a></li>
+      <li><a href="index.html#covenants">Covenants</a></li>
+      <li><a href="index.html#milestones">Milestones</a></li>
+      <li><a href="interviews.html">Contextual Inquiry</a></li>
+      <li><a href="personas.html">Personas</a></li>
+      <li><a href="scenarios.html">Scenarios</a></li>
+      <li><a href="critiques.html">Critiques</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">✦ Milestone 04, Scenarios</div>
+  <h1>Scenarios<span>.</span></h1>
+  <p class="tagline">Our personas, dropped into real trips, each one ending with the persona's goal met using VANTAGE.</p>
+  <p class="caveat">Each scenario names the <a href="personas.html">persona</a> and goal it features. Underneath, a through line names the <a href="interviews.html">affinity diagram</a> key issue and the persona behavior pattern it addresses.</p>
+</header>
+
+<div class="wrap">
+
+  <section>
+    <div class="sec-head"><span class="sec-num">01</span><h2>How to Read These</h2></div>
+    <div class="stack">
+      <div class="panel">
+        <p>Each scenario is a cartoon of four to six panels, read left to right and top to bottom. Panels are numbered and time-stamped in the drawing, and the label under each one gives its panel type. VANTAGE is drawn as a lo-fi sketch on purpose. These cartoons are the reference we will check our Milestone 5 prototype against.</p>
+        <p style="margin-bottom:0;">In line with our <a href="index.html#scope">scope</a>, every scenario stops at the hand-off. VANTAGE shows the comparison, and the rider confirms the booking inside the provider's own app ("Open in Uber"). Booking, payment, and anything after the ride is booked stay out of scope, as listed under the anti-persona.</p>
+      </div>
+      <ul class="legend">
+        <li><b>Manual step</b>Something the persona does in the world, without the product.</li>
+        <li><b>User with lo-fi product</b>The persona holding or using a very rough version of VANTAGE.</li>
+        <li><b>Lo-fi screen closeup</b>A rough sketch of what the screen shows at that moment.</li>
+        <li><b>Behind the scenes</b>What the system is doing out of view.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="scenario-maya">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Maya Finds a Safe, Affordable Ride Home After Studying</h2></div>
+    <div class="attrib">By Nidhi Kiran</div>
+    <div class="panel">
+      <dl class="scenario-meta">
+        <dt>Persona</dt><dd><a href="personas.html">Maya Chen</a>, primary persona (the everyday comparer)</dd>
+        <dt>Goal</dt><dd>Find a ride home that balances cost, pickup time, and safety without switching between multiple apps.</dd>
+        <dt>Goal met</dt><dd>Panel 5: she books the Uber that arrives sooner, waits inside until it is close, and heads home.</dd>
+      </dl>
+
+      <ol class="strip tall">
+        <li><figure><img src="images/scenarios/maya-1.png" alt="Panel 1, 10:30 PM. Maya has just finished studying at the library. Since it is late, she does not want to walk home alone and needs to find a ride." loading="lazy"><figcaption><b>1</b>Manual step</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/maya-2.png" alt="Panel 2, 10:31 PM. Instead of checking Uber and Lyft separately, Maya opens Vantage, enters her destination, and searches for a ride home." loading="lazy"><figcaption><b>2</b>User with lo-fi product</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/maya-3.png" alt="Panel 3, 10:32 PM. Vantage shows both rideshare options in one place: Uber $19 with a 6 minute pickup, Lyft $17 with a 9 minute pickup." loading="lazy"><figcaption><b>3</b>Lo-fi screen closeup</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/maya-4.png" alt="Panel 4, 10:33 PM. Maya thinks about the tradeoff. She usually tries to save money, but because she is alone at night, a shorter wait feels safer." loading="lazy"><figcaption><b>4</b>User with lo-fi product</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/maya-5.png" alt="Panel 5, 10:34 PM. Maya opens Uber to confirm the ride, waits inside until the driver is close, and heads home. She found a ride that balances cost, convenience, and safety." loading="lazy"><figcaption><b>5</b>Manual step</figcaption></figure></li>
+      </ol>
+
+      <div class="through-line">
+        <span class="label">Through line</span>
+        <ul>
+          <li><span class="tag">Key issue</span>"Comparing transportation across separate apps creates memory and coordination work" (P03-16, P03-17, P05-12, P06-16, P08-17)<br><span class="tag">Persona behavior</span>Compares prices and pickup times across apps, and has to remember them</li>
+          <li><span class="tag">Key issue</span>"Safety, comfort, and environmental conditions change transportation decisions, especially at night" (P01-35, P07-06, P07-07, P05-39)<br><span class="tag">Persona behavior</span>Puts safety first at night</li>
+        </ul>
+        <p>Maya compares rideshare prices and pickup times before booking, but her priorities change depending on the situation. VANTAGE displays prices and pickup times in one place, so she can make a decision that balances affordability, convenience, and safety.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenario-daniel">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Daniel Organizes a Group Ride Downtown</h2></div>
+    <div class="attrib">By Vibha Datla</div>
+    <div class="panel">
+      <dl class="scenario-meta">
+        <dt>Persona</dt><dd><a href="personas.html">Daniel Kim</a>, secondary persona (the group ride organizer)</dd>
+        <dt>Goal</dt><dd>Find an affordable ride that fits all six friends without splitting into separate cars.</dd>
+        <dt>Goal met</dt><dd>Panel 5: the UberXL is booked and the whole group rides together for $8 each.</dd>
+      </dl>
+
+      <ol class="strip tall">
+        <li><figure><img src="images/scenarios/daniel-1.png" alt="Panel 1, 9:15 PM. Daniel and five friends are getting ready to go downtown. They want to ride together, but a regular Uber only fits four people." loading="lazy"><figcaption><b>1</b>Manual step</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/daniel-2.png" alt="Panel 2, 9:16 PM. Instead of checking Uber and Lyft separately, Daniel opens Vantage, enters their destination, and selects six passengers." loading="lazy"><figcaption><b>2</b>User with lo-fi product</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/daniel-3.png" alt="Panel 3, 9:17 PM. Vantage shows UberXL $48, 6 min, $8 per person; two UberX $44, 8 min, $7.33 per person; Lyft XL $50, 7 min, $8.33 per person." loading="lazy"><figcaption><b>3</b>Lo-fi screen closeup</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/daniel-4.png" alt="Panel 4, 9:18 PM. Daniel shows the options to his friends. Since the difference is less than a dollar per person, everyone agrees to take the larger car so they can all ride together." loading="lazy"><figcaption><b>4</b>User with lo-fi product</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/daniel-5.png" alt="Panel 5, 9:19 PM. Daniel opens Uber to book the UberXL through Vantage, confirms the ride, and shares the details in the group chat. Everyone heads outside together to meet the driver." loading="lazy"><figcaption><b>5</b>Manual step</figcaption></figure></li>
+      </ol>
+
+      <div class="through-line">
+        <span class="label">Through line</span>
+        <ul>
+          <li><span class="tag">Key issue</span>"Group transportation decisions center on capacity, staying together, and shared cost" (P01-05, P01-08, P02-21)<br><span class="tag">Persona behavior</span>Checks how many people fit in a car; thinks in cost per person</li>
+          <li><span class="tag">Key issue</span>"Group and individual trips have different transportation decision structures", sub-group "Who is traveling changes how the transportation decision gets made" (P02-30, P02-31, P06-20)<br><span class="tag">Persona behavior</span>Weighs his friends' preferences before booking (panel 4)</li>
+          <li><span class="tag">Key issue</span>"Comparing transportation across separate apps creates memory and coordination work" (P02-11, P02-12, P03-16)<br><span class="tag">Persona behavior</span>Opens a familiar app first, then checks others</li>
+        </ul>
+        <p>Daniel checks vehicle capacity, compares fares per person, and considers his friends' preferences before booking. VANTAGE shows prices, pickup times, and cost per person in one place instead of making him switch between Uber and Lyft.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenario-elena">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Elena Gets Home After a Late Study Session</h2></div>
+    <div class="attrib">By Zach Smith</div>
+    <div class="panel">
+      <dl class="scenario-meta">
+        <dt>Persona</dt><dd><a href="personas.html">Elena Torres</a>, secondary persona (the multimodal planner)</dd>
+        <dt>Goal</dt><dd>Get home safely at night, and pay for a ride only when the bus really won't work.</dd>
+        <dt>Goal met</dt><dd>Panel 5: she is in an Uber by 11:27 PM instead of waiting alone at a dark stop. Panel 6: the next afternoon the bus wins and she keeps the money.</dd>
+      </dl>
+
+      <ol class="strip wide">
+        <li><figure><img src="images/scenarios/elena-1.png" alt="Panel 1, 11:20 PM. Elena walks out of a late study session. In the daytime she would just catch the free bus home to Riverside, but this late she is not sure how often it is still running." loading="lazy"><figcaption><b>1</b>Manual step</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/elena-2.png" alt="Panel 2, 11:21 PM. Normally she checks Google Maps, then Uber, then Lyft. This time she opens VANTAGE once. Home is already saved, and the bus shows up in the same list as the rides: free but 18 minutes out, Uber at $21, Lyft at $18." loading="lazy"><figcaption><b>2</b>User with lo-fi product</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/elena-3.png" alt="Panel 3, 11:22 PM. She taps Fastest and the bus drops to the bottom. Eighteen minutes alone at a dark stop is the part she will not do this late, and she found that out before walking to the stop." loading="lazy"><figcaption><b>3</b>Lo-fi screen closeup</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/elena-4.png" alt="Panel 4, 11:23 PM. Uber and Lyft sit side by side, so there is nothing to hold in her head. Lyft saves $3 but means 6 more minutes on the curb by herself. She picks Uber." loading="lazy"><figcaption><b>4</b>Lo-fi screen closeup</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/elena-5.png" alt="Panel 5, 11:27 PM. She taps Open in Uber, confirms the ride there, and is in the car by 11:27. The whole decision took about a minute and one app instead of three." loading="lazy"><figcaption><b>5</b>Lo-fi screen closeup</figcaption></figure></li>
+        <li><figure><img src="images/scenarios/elena-6.png" alt="Panel 6, 2:10 PM the next day. She runs the same check. The bus is 4 minutes away, so she takes it and keeps the $20. In daylight the free option wins, and VANTAGE shows her that just as fast." loading="lazy"><figcaption><b>6</b>User with lo-fi product</figcaption></figure></li>
+      </ol>
+
+      <div class="through-line">
+        <span class="label">Through line</span>
+        <ul>
+          <li><span class="tag">Key issue</span>"Public transit, walking, and driving remain alternatives, but their usefulness depends heavily on context" (P07-01, P07-02, P04-12)<br><span class="tag">Persona behavior</span>Starts in Google Maps and treats rideshare as the fallback</li>
+          <li><span class="tag">Key issue</span>"Safety, comfort, and environmental conditions change transportation decisions, especially at night" (P07-06, P07-07, P05-39)<br><span class="tag">Persona behavior</span>Lets the time of day and how much slack she has pick the mode</li>
+          <li><span class="tag">Key issue</span>"Comparing transportation across separate apps creates memory and coordination work" (P07-19, P07-22, P07-24)<br><span class="tag">Persona behavior</span>Juggles estimates from three apps in her head and loses track</li>
+        </ul>
+        <p>Elena checks whether the bus is realistic before paying, waits for it in daylight, and won't stand at a stop alone late. Putting the bus and both rideshare quotes on one screen removes the moment where P07 had to retype their address in Lyft and then forgot the Uber fare.</p>
+      </div>
+    </div>
+  </section>
+
+  <section style="border-bottom:none;">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Through Line at a Glance</h2></div>
+    <div class="panel table-scroll">
+      <table class="through">
+        <thead><tr><th>Scenario</th><th>Persona behavior pattern</th><th>Affinity key issue (top-level label)</th></tr></thead>
+        <tbody>
+          <tr><td class="who">Maya, ride home</td><td>Compares across apps and has to remember</td><td>"Comparing transportation across separate apps creates memory and coordination work"</td></tr>
+          <tr><td class="who">Maya, ride home</td><td>Puts safety first at night</td><td>"Safety, comfort, and environmental conditions change transportation decisions, especially at night"</td></tr>
+          <tr><td class="who">Daniel, group ride</td><td>Checks how many people fit; thinks in cost per person</td><td>"Group transportation decisions center on capacity, staying together, and shared cost"</td></tr>
+          <tr><td class="who">Daniel, group ride</td><td>Weighs his friends' preferences</td><td>"Group and individual trips have different transportation decision structures"</td></tr>
+          <tr><td class="who">Daniel, group ride</td><td>Opens a familiar app first, then checks others</td><td>"Comparing transportation across separate apps creates memory and coordination work"</td></tr>
+          <tr><td class="who">Elena, late night</td><td>Starts in Google Maps, rideshare as fallback</td><td>"Public transit, walking, and driving remain alternatives, but their usefulness depends heavily on context"</td></tr>
+          <tr><td class="who">Elena, late night</td><td>Time of day and slack pick the mode</td><td>"Safety, comfort, and environmental conditions change transportation decisions, especially at night"</td></tr>
+          <tr><td class="who">Elena, late night</td><td>Juggles estimates from three apps</td><td>"Comparing transportation across separate apps creates memory and coordination work"</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+</div>
+
+<footer>VANTAGE: Rideshare Price Intelligence, Contextual Design Project</footer>
+
+</body>
+</html>

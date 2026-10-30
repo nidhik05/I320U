@@ -129,3 +129,23 @@ table.through td.who { white-space:nowrap; color:var(--text-dim); }
 .meter-dot { position:absolute; top:50%; width:14px; height:14px; border-radius:50%; background:var(--accent); transform:translate(-50%,-50%); }
 .dash .anti .meter-dot { background:var(--danger); }
 @media (max-width:760px) { .panel { padding:22px 18px; } }
+.scenario-meta { display:grid; grid-template-columns:auto 1fr; gap:6px 16px; font-size:.95rem; margin:14px 0 22px; }
+.scenario-meta dt { color:var(--accent); font-weight:700; font-size:.74rem; text-transform:uppercase; letter-spacing:.06em; padding-top:3px; }
+.scenario-meta dd { margin:0; }
+.strip { display:grid; gap:14px; list-style:none; padding-left:0; margin:0 0 22px; }
+.strip.wide { grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); }
+.strip.tall { grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); }
+.strip li { margin:0; }
+.strip figure { margin:0; background:var(--bg-raised); border:1px solid var(--border); border-radius:10px; overflow:hidden; }
+.strip img { display:block; width:100%; height:auto; background:#fffdf6; }
+.strip figcaption { padding:8px 12px; font-size:.74rem; font-weight:700; text-transform:uppercase; letter-spacing:.05em; color:var(--text-dim); }
+.strip figcaption b { color:var(--accent); margin-right:6px; }
+.through-line { background:var(--accent-soft); border-left:4px solid var(--accent); border-radius:10px; padding:18px 22px; }
+.through-line .label { text-transform:uppercase; letter-spacing:.08em; font-size:.72rem; font-weight:700; color:var(--accent); display:block; margin-bottom:10px; }
+.through-line ul { list-style:none; padding-left:0; margin:0 0 12px; font-size:.92rem; }
+.through-line li { margin-bottom:8px; }
+.through-line .tag { color:var(--text-dim); font-size:.74rem; text-transform:uppercase; letter-spacing:.05em; display:block; }
+.through-line p:last-child { margin-bottom:0; }
+.legend { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; list-style:none; padding-left:0; margin:0; }
+.legend li { background:var(--bg-raised); border:1px solid var(--border); border-radius:10px; padding:12px 14px; margin:0; font-size:.9rem; }
+.legend b { display:block; color:var(--accent); font-size:.78rem; text-transform:uppercase; letter-spacing:.05em; margin-bottom:4px; }

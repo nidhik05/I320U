@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prototype — VANTAGE</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="index.html">VANTAGE<span>.</span></a>
+    <ul>
+      <li><a href="index.html#team">Team</a></li>
+      <li><a href="index.html#customer">Customer</a></li>
+      <li><a href="index.html#problem">Problem</a></li>
+      <li><a href="index.html#solution">Solution</a></li>
+      <li><a href="index.html#scope">Scope</a></li>
+      <li><a href="index.html#stakeholders">Stakeholders</a></li>
+      <li><a href="index.html#covenants">Covenants</a></li>
+      <li><a href="index.html#milestones">Milestones</a></li>
+      <li><a href="interviews.html">Contextual Inquiry</a></li>
+      <li><a href="personas.html">Personas</a></li>
+      <li><a href="scenarios.html">Scenarios</a></li>
+      <li><a href="prototype.html">Prototype</a></li>
+      <li><a href="critiques.html">Critiques</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="eyebrow">✦ Milestone 05, High-Fidelity Prototype</div>
+  <h1>Prototype<span>.</span></h1>
+  <p class="tagline">VANTAGE is a transportation comparison application designed to simplify how users make transportation decisions in Austin. The application allows users to compare estimated fares, pickup times, passenger capacity, and transportation options without navigating between multiple provider applications.</p>
+  <p class="caveat">Building on the <a href="personas.html">personas</a>, <a href="scenarios.html">scenarios</a>, and user flows developed in previous milestones, we created an interactive high-fidelity prototype in Figma. Our goal was to develop a prototype that supports realistic user interactions and allows us to evaluate the usability of our design through future user testing.</p>
+</header>
+
+<div class="wrap">
+
+  <section id="walkthrough">
+    <div class="sec-head"><span class="sec-num">01</span><h2>High-Fidelity Prototype and Walkthrough</h2></div>
+    <div class="panel">
+      <p>Our interactive prototype demonstrates the complete transportation comparison experience, from selecting a destination and adjusting passenger capacity to comparing transportation options and continuing to a provider.</p>
+      <h3>Interactive Figma Prototype</h3>
+      <p><a class="btn" href="https://www.figma.com/proto/ERH1t8lsHorxdCT04P5rrx/m5?node-id=53-3296&amp;p=f&amp;t=4w2HHnDAThDyzdho-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=19%3A2&amp;starting-point-node-id=53%3A3261&amp;show-proto-sidebar=1" target="_blank" rel="noopener">Open the prototype in Figma</a></p>
+      <h3>Milestone 5 Walkthrough Video</h3>
+      <video controls preload="metadata" playsinline style="display:block; width:100%; max-width:320px; margin:0 auto; border-radius:12px; border:1px solid rgba(255,255,255,0.1); background:#000;">
+        <source src="images/prototype/m5-walkthrough.mp4" type="video/mp4">
+        Your browser can't play this video. <a href="images/prototype/m5-walkthrough.mp4">Download the walkthrough</a>.
+      </video>
+    </div>
+  </section>
+
+  <section id="scenarios">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Scenario Coverage</h2></div>
+    <p style="color:var(--text-dim); margin-top:-14px; margin-bottom:26px; max-width:640px;">The prototype supports four primary scenarios developed from our previous personas and user flows.</p>
+    <div class="panel table-scroll">
+      <table class="through">
+        <thead><tr><th>Persona</th><th>Scenario</th><th>Supported Functionality</th></tr></thead>
+        <tbody>
+          <tr><td class="who">Maya Chen</td><td>Finding an affordable ride home at night</td><td>Destination selection, fare comparison, ride selection, and provider handoff</td></tr>
+          <tr><td class="who">Daniel Kim</td><td>Finding transportation for six passengers</td><td>Passenger selection, capacity filtering, group transportation comparison, and cost-per-person estimates</td></tr>
+          <tr><td class="who">Elena Torres</td><td>Finding transportation with a shorter wait at night</td><td>Multimodal comparison, sorting by pickup time, and provider selection</td></tr>
+          <tr><td class="who">Elena Torres</td><td>Finding affordable transportation during the day</td><td>Public transportation comparison, CapMetro selection, and provider handoff</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="color:var(--text-dim); margin-top:18px; max-width:640px;">These scenarios demonstrate how transportation preferences can vary depending on the user's circumstances, priorities, and group size.</p>
+  </section>
+
+  <section id="departures">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Departures from Our Original Scenarios</h2></div>
+    <p style="color:var(--text-dim); margin-top:-14px; margin-bottom:26px; max-width:640px;">While developing our high-fidelity prototype, we made a few changes to our original <a href="scenarios.html">scenarios</a> to improve the overall user experience. Although some interactions and transportation options changed, the primary goals of each persona remained the same.</p>
+    <div class="stack">
+      <div class="panel">
+        <h3>1. Maya Chen — Individual Ride Home</h3>
+        <p>In our original scenario, Maya compared Uber and Lyft and ultimately selected Uber. In our high-fidelity prototype, we introduced Robotaxi as another transportation option, and Maya instead selects Lyft. Since affordability was one of Maya's main priorities, we wanted her final decision to better reflect that goal. Adding Robotaxi also gives users more options to consider when comparing price and pickup time.</p>
+      </div>
+      <div class="panel">
+        <h3>2. Daniel Kim — Group Transportation</h3>
+        <p>Originally, Daniel selected the number of passengers through a separate pop-up and ultimately chose UberXL. We replaced the pop-up with plus and minus buttons directly on the home screen to reduce the number of steps required to plan a trip.</p>
+        <p>We also introduced Fetii as an option when six passengers are selected. Since Daniel wants to travel with his friends without splitting into multiple vehicles, we felt that including a service specifically designed for group transportation better addressed his needs.</p>
+      </div>
+      <div class="panel">
+        <h3>3. Elena Torres — Nighttime Transportation</h3>
+        <p>In our original scenario, Uber had the shortest estimated pickup time. With the addition of Robotaxi, Uber is no longer necessarily the fastest option. However, Elena still selects Uber in our walkthrough to demonstrate that users may have personal preferences beyond price and pickup time.</p>
+        <p>We wanted VANTAGE to help users compare their options rather than automatically decide which transportation service is best for them.</p>
+      </div>
+      <div class="panel">
+        <h3>4. Elena Torres — Daytime Public Transportation</h3>
+        <p>In our original scenario, Elena compared Uber, Lyft, and CapMetro. We expanded the comparison to include Robotaxi while keeping CapMetro as her final selection.</p>
+        <p>We wanted to maintain a consistent comparison experience regardless of the time of day while still allowing users to make decisions based on their individual circumstances. Elena's main priority during the day is affordability, so her original goal and final transportation choice remain unchanged.</p>
+      </div>
+    </div>
+    <p style="color:var(--text-dim); margin-top:18px; max-width:640px;">Overall, these changes were made to reduce unnecessary interactions, expand transportation options, and give users more flexibility when making transportation decisions.</p>
+  </section>
+
+  <section id="design-decisions">
+    <div class="sec-head"><span class="sec-num">04</span><h2>Design Decisions and Iterations</h2></div>
+    <p style="color:var(--text-dim); margin-top:-14px; margin-bottom:26px; max-width:640px;">Throughout the transition from our low-fidelity prototype to our high-fidelity prototype, we made several changes to improve usability and support a wider range of transportation needs.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Map-First Interface</h3>
+        <p>We redesigned the home screen to emphasize the user's current location and destination. The map provides geographic context, while the trip planner groups the primary inputs into one accessible interface.</p>
+      </div>
+      <div class="card">
+        <h3>Passenger Selection</h3>
+        <p>We introduced inline increment and decrement controls that allow users to adjust their passenger count from one to six without navigating to a separate screen. Transportation options are filtered based on passenger capacity.</p>
+      </div>
+      <div class="card">
+        <h3>Expanded Transportation Options</h3>
+        <p>We introduced Robotaxi and Fetii alongside Uber, Lyft, and CapMetro to accommodate different transportation preferences. Robotaxi is available for groups of up to four passengers in our prototype, while Fetii becomes available for groups of six.</p>
+      </div>
+      <div class="card">
+        <h3>Comparison and Sorting</h3>
+        <p>Users can compare transportation options based on estimated price and pickup time. For group transportation, estimated costs per person are also displayed to support shared transportation decisions.</p>
+      </div>
+      <div class="card">
+        <h3>Visual Design</h3>
+        <p>We developed a consistent visual system using a dark color palette, lime-green accents, recognizable provider colors, and subtle translucent interface elements. Reusable components and consistent layouts help maintain visual consistency throughout the application.</p>
+      </div>
+      <div class="card">
+        <h3>Prototype Consolidation</h3>
+        <p>We consolidated repeated screens using reusable components, variables, and conditional interactions. This reduces duplication while allowing users to explore different transportation options and passenger counts within the same interactive experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="user-testing">
+    <div class="sec-head"><span class="sec-num">05</span><h2>Preparation for User Testing</h2></div>
+    <div class="panel">
+      <p>The prototype is intended to evaluate whether users can independently complete transportation-related tasks and understand the information presented to them.</p>
+      <p>During user testing, we plan to evaluate:</p>
+      <ul class="checklist">
+        <li>Whether users can independently enter or select a destination.</li>
+        <li>Whether users understand how passenger capacity affects transportation availability.</li>
+        <li>Whether users can identify transportation options that match their priorities.</li>
+        <li>Whether users understand the difference between sorting by price and pickup time.</li>
+        <li>Whether users can confidently select a transportation provider and complete the simulated handoff.</li>
+      </ul>
+      <p>We will also observe navigation difficulties, hesitation, confusion, and feedback related to the presentation of transportation options.</p>
+    </div>
+  </section>
+
+  <section id="limitations" style="border-bottom:none;">
+    <div class="sec-head"><span class="sec-num">06</span><h2>Prototype Limitations</h2></div>
+    <div class="panel">
+      <p>The prototype uses simulated transportation prices, pickup times, availability, and map information. It does not connect to live transportation provider APIs or process actual bookings.</p>
+      <p>Provider handoffs are simulated to demonstrate the intended user experience. These limitations allow us to focus our user testing on navigation, information presentation, and transportation decision-making.</p>
+    </div>
+  </section>
+
+
+</div>
+
+<footer>VANTAGE: Rideshare Price Intelligence, Contextual Design Project</footer>
+
+</body>
+</html>
